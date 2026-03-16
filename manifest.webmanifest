@@ -1,0 +1,18 @@
+
+{
+  "name": "Práctica Pruebas Saber – 8°",
+  "short_name": "Saber 8",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#0ea5e9",
+  "description": "Simulador tipo ICFES para estudiantes de grado 8° en Matemáticas, Lectura, Ciencias, Ciudadanas e Inglés.",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l8.66 5v10L12 22l-8.66-5V7L12 2z' fill='%230ea5e9'/%3E%3Cpath d='M12 6l5.2 3v6L12 18l-5.2-3V9L12 6z' fill='%231e293b'/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
